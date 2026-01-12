@@ -1,0 +1,32 @@
+body {
+    background-color: #dadada;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+}
+
+.box {
+    background-color: teal;
+    padding: 24px;
+    border-radius: 16px;
+    color: white;
+}
+
+.home_page {
+    text-align: center;
+    margin-top: 16px;
+    font-weight: 600;
+}
+
+/* media quarys */
+@media screen and (max-width:576px) {
+    body {
+        background-color: tomato;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+}

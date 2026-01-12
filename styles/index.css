@@ -1,0 +1,9 @@
+body {
+    background-color: teal;
+    text-align: center;
+}
+
+.a_link {
+    margin-top: 16px;
+    font-weight: 600;
+}

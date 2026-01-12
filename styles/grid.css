@@ -1,0 +1,33 @@
+.container {
+    display: grid;
+    gap: 32px;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 200px);
+}
+.box {
+    background-color: gray;
+    padding: 16px;
+}
+
+#sidebar {
+    grid-row: span 5;
+}
+
+.footer {
+    grid-column: span 3;
+}
+
+
+.home_page {
+    text-align: center;
+    margin-top: 16px;
+    font-weight: 600;
+}
+
+/* media query */
+@media screen and (max-width:567px) {
+    .box {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+}
